@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-05",
+  "fetchedAt": "2026-12-05T02:54:47.218Z",
+  "source": "https://github.com/trending?since=daily",
+  "repos": [
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "starsToday": 694,
+      "totalStars": 339619,
+      "forks": 28714
+    },
+    {
+      "name": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "starsToday": 297,
+      "totalStars": 20455,
+      "forks": 2960
+    },
+    {
+      "name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "starsToday": 279,
+      "totalStars": 21679,
+      "forks": 2638
+    },
+    {
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "starsToday": 231,
+      "totalStars": 17274,
+      "forks": 1206
+    },
+    {
+      "name": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "language": "TypeScript",
+      "starsToday": 215,
+      "totalStars": 125177,
+      "forks": 23935
+    },
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "starsToday": 158,
+      "totalStars": 60640,
+      "forks": 4914
+    },
+    {
+      "name": "ravindu644/Droidspaces-OSS",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "language": "Kotlin",
+      "starsToday": 135,
+      "totalStars": 3109,
+      "forks": 367
+    },
+    {
+      "name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "starsToday": 66,
+      "totalStars": 31412,
+      "forks": 2578
+    },
+    {
+      "name": "Universidade-Livre/ciencia-da-computacao",
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "language": null,
+      "starsToday": 59,
+      "totalStars": 21330,
+      "forks": 1745
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "starsToday": 49,
+      "totalStars": 91060,
+      "forks": 39541
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "starsToday": 28,
+      "totalStars": 7229,
+      "forks": 1461
+    }
+  ]
+}
