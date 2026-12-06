@@ -1,106 +1,133 @@
 {
-  "date": "2026-12-05",
-  "fetchedAt": "2026-12-05T02:54:47.218Z",
+  "date": "2026-12-06",
+  "fetchedAt": "2026-12-06T02:20:38.238Z",
   "source": "https://github.com/trending?since=daily",
   "repos": [
+    {
+      "name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": null,
+      "starsToday": 1600,
+      "totalStars": 134881,
+      "forks": 14834
+    },
     {
       "name": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "starsToday": 694,
-      "totalStars": 339619,
-      "forks": 28714
-    },
-    {
-      "name": "andrewyng/openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "description": "",
-      "language": "Python",
-      "starsToday": 297,
-      "totalStars": 20455,
-      "forks": 2960
-    },
-    {
-      "name": "cursor/plugins",
-      "url": "https://github.com/cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "language": "TypeScript",
-      "starsToday": 279,
-      "totalStars": 21679,
-      "forks": 2638
+      "starsToday": 1125,
+      "totalStars": 340544,
+      "forks": 28895
     },
     {
       "name": "thesysdev/openui",
       "url": "https://github.com/thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "starsToday": 231,
-      "totalStars": 17274,
-      "forks": 1206
+      "starsToday": 964,
+      "totalStars": 18275,
+      "forks": 1342
     },
     {
-      "name": "TauricResearch/TradingAgents",
-      "url": "https://github.com/TauricResearch/TradingAgents",
-      "description": "TradingAgents: Towards Agentic Finance Research",
-      "language": "TypeScript",
-      "starsToday": 215,
-      "totalStars": 125177,
-      "forks": 23935
-    },
-    {
-      "name": "ChromeDevTools/chrome-devtools-mcp",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "description": "Chrome DevTools for coding agents",
-      "language": "TypeScript",
-      "starsToday": 158,
-      "totalStars": 60640,
-      "forks": 4914
-    },
-    {
-      "name": "ravindu644/Droidspaces-OSS",
-      "url": "https://github.com/ravindu644/Droidspaces-OSS",
-      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
-      "language": "Kotlin",
-      "starsToday": 135,
-      "totalStars": 3109,
-      "forks": 367
+      "name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "starsToday": 804,
+      "totalStars": 52066,
+      "forks": 6030
     },
     {
       "name": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
-      "starsToday": 66,
-      "totalStars": 31412,
-      "forks": 2578
+      "starsToday": 499,
+      "totalStars": 32000,
+      "forks": 2726
     },
     {
-      "name": "Universidade-Livre/ciencia-da-computacao",
-      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
-      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
-      "language": null,
-      "starsToday": 59,
-      "totalStars": 21330,
-      "forks": 1745
+      "name": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "starsToday": 397,
+      "totalStars": 77334,
+      "forks": 12099
+    },
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "starsToday": 345,
+      "totalStars": 61015,
+      "forks": 5045
     },
     {
       "name": "bitcoin/bitcoin",
       "url": "https://github.com/bitcoin/bitcoin",
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
-      "starsToday": 49,
-      "totalStars": 91060,
-      "forks": 39541
+      "starsToday": 307,
+      "totalStars": 91324,
+      "forks": 39662
     },
     {
-      "name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
+      "name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "starsToday": 274,
+      "totalStars": 21914,
+      "forks": 2760
+    },
+    {
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
-      "starsToday": 28,
-      "totalStars": 7229,
-      "forks": 1461
+      "starsToday": 181,
+      "totalStars": 81246,
+      "forks": 7679
+    },
+    {
+      "name": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
+      "language": "C++",
+      "starsToday": 173,
+      "totalStars": 137661,
+      "forks": 26682
+    },
+    {
+      "name": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "starsToday": 167,
+      "totalStars": 3287,
+      "forks": 7359
+    },
+    {
+      "name": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "starsToday": 81,
+      "totalStars": 24503,
+      "forks": 2358
+    },
+    {
+      "name": "figma/mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "description": "A guide on how to use the Figma MCP server",
+      "language": "Python",
+      "starsToday": 14,
+      "totalStars": 2409,
+      "forks": 306
     }
   ]
 }
