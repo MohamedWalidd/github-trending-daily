@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-09",
+  "fetchedAt": "2026-12-09T05:44:22.634Z",
+  "source": "https://github.com/trending?since=daily",
+  "repos": [
+    {
+      "name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "starsToday": 1709,
+      "totalStars": 10187,
+      "forks": 979
+    },
+    {
+      "name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "starsToday": 1409,
+      "totalStars": 13510,
+      "forks": 1143
+    },
+    {
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "starsToday": 1187,
+      "totalStars": 21718,
+      "forks": 1698
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "starsToday": 714,
+      "totalStars": 9318,
+      "forks": 1840
+    },
+    {
+      "name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "starsToday": 618,
+      "totalStars": 4709,
+      "forks": 934
+    },
+    {
+      "name": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "language": "JavaScript",
+      "starsToday": 575,
+      "totalStars": 32879,
+      "forks": 3301
+    },
+    {
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "starsToday": 465,
+      "totalStars": 82603,
+      "forks": 7951
+    },
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "starsToday": 398,
+      "totalStars": 62376,
+      "forks": 5262
+    },
+    {
+      "name": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "starsToday": 247,
+      "totalStars": 22284,
+      "forks": 3291
+    },
+    {
+      "name": "rohitg00/ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "language": "Python",
+      "starsToday": 219,
+      "totalStars": 82537,
+      "forks": 14904
+    },
+    {
+      "name": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "language": "TypeScript",
+      "starsToday": 129,
+      "totalStars": 83496,
+      "forks": 9869
+    },
+    {
+      "name": "nodejs/node",
+      "url": "https://github.com/nodejs/node",
+      "description": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "language": "JavaScript",
+      "starsToday": 45,
+      "totalStars": 123767,
+      "forks": 38000
+    },
+    {
+      "name": "prometheus/prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "description": "The Prometheus monitoring system and time series database.",
+      "language": "Go",
+      "starsToday": 43,
+      "totalStars": 68446,
+      "forks": 11157
+    },
+    {
+      "name": "grafana/loki",
+      "url": "https://github.com/grafana/loki",
+      "description": "Like Prometheus, but for logs.",
+      "language": "Go",
+      "starsToday": 29,
+      "totalStars": 29571,
+      "forks": 4270
+    },
+    {
+      "name": "zeux/meshoptimizer",
+      "url": "https://github.com/zeux/meshoptimizer",
+      "description": "Mesh optimization library that makes meshes smaller and faster to render",
+      "language": "C++",
+      "starsToday": 27,
+      "totalStars": 9355,
+      "forks": 826
+    },
+    {
+      "name": "goharbor/harbor",
+      "url": "https://github.com/goharbor/harbor",
+      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "language": "Go",
+      "starsToday": 24,
+      "totalStars": 30091,
+      "forks": 5507
+    },
+    {
+      "name": "helm/helm",
+      "url": "https://github.com/helm/helm",
+      "description": "The Kubernetes Package Manager",
+      "language": "Go",
+      "starsToday": 23,
+      "totalStars": 30773,
+      "forks": 7994
+    },
+    {
+      "name": "prettier/prettier",
+      "url": "https://github.com/prettier/prettier",
+      "description": "Prettier is an opinionated code formatter.",
+      "language": "JavaScript",
+      "starsToday": 19,
+      "totalStars": 52746,
+      "forks": 5122
+    },
+    {
+      "name": "elastic/elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "language": "Java",
+      "starsToday": 18,
+      "totalStars": 79136,
+      "forks": 26180
+    },
+    {
+      "name": "rancher/rancher",
+      "url": "https://github.com/rancher/rancher",
+      "description": "Complete container management platform",
+      "language": "Go",
+      "starsToday": 14,
+      "totalStars": 26253,
+      "forks": 3277
+    },
+    {
+      "name": "fluxcd/flux2",
+      "url": "https://github.com/fluxcd/flux2",
+      "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "language": "Go",
+      "starsToday": 13,
+      "totalStars": 8744,
+      "forks": 867
+    }
+  ]
+}
