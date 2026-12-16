@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "fetchedAt": "2026-12-15T12:00:01.701Z",
+  "date": "2026-12-16",
+  "fetchedAt": "2026-12-16T05:56:45.692Z",
   "source": "https://github.com/trending?since=daily",
   "repos": [
     {
@@ -8,99 +8,99 @@
       "url": "https://github.com/heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
-      "starsToday": 3188,
-      "totalStars": 105759,
-      "forks": 10019
+      "starsToday": 3193,
+      "totalStars": 107196,
+      "forks": 10110
     },
     {
       "name": "twobirdsfly/Hentai-Park",
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
-      "starsToday": 2655,
-      "totalStars": 16533,
-      "forks": 1934
+      "starsToday": 2654,
+      "totalStars": 17728,
+      "forks": 2065
     },
     {
       "name": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "starsToday": 1689,
-      "totalStars": 14650,
-      "forks": 2654
+      "starsToday": 1685,
+      "totalStars": 16583,
+      "forks": 2934
     },
     {
       "name": "horizon-rust/horizon",
       "url": "https://github.com/horizon-rust/horizon",
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
-      "starsToday": 1215,
-      "totalStars": 13458,
-      "forks": 2529
+      "starsToday": 1216,
+      "totalStars": 14195,
+      "forks": 2565
     },
     {
       "name": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "starsToday": 970,
-      "totalStars": 40806,
-      "forks": 2697
+      "starsToday": 968,
+      "totalStars": 41358,
+      "forks": 2733
     },
     {
       "name": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "starsToday": 904,
-      "totalStars": 347700,
-      "forks": 29538
+      "starsToday": 953,
+      "totalStars": 348578,
+      "forks": 29607
     },
     {
       "name": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "starsToday": 671,
-      "totalStars": 272600,
-      "forks": 62496
+      "starsToday": 672,
+      "totalStars": 273158,
+      "forks": 62591
     },
     {
       "name": "danieldaeschle/rusty-teams",
       "url": "https://github.com/danieldaeschle/rusty-teams",
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
-      "starsToday": 616,
-      "totalStars": 1427,
-      "forks": 173
+      "starsToday": 621,
+      "totalStars": 2021,
+      "forks": 227
     },
     {
       "name": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "starsToday": 589,
-      "totalStars": 338131,
-      "forks": 30189
-    },
-    {
-      "name": "shiyu-coder/Kronos",
-      "url": "https://github.com/shiyu-coder/Kronos",
-      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "language": "Python",
-      "starsToday": 321,
-      "totalStars": 49305,
-      "forks": 8265
+      "starsToday": 588,
+      "totalStars": 338693,
+      "forks": 30211
     },
     {
       "name": "openai/plugins",
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "starsToday": 62,
-      "totalStars": 8874,
-      "forks": 1171
+      "starsToday": 106,
+      "totalStars": 9339,
+      "forks": 1198
+    },
+    {
+      "name": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "language": "Python",
+      "starsToday": 76,
+      "totalStars": 49537,
+      "forks": 8284
     }
   ]
 }
