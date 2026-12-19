@@ -1,106 +1,124 @@
 {
-  "date": "2026-12-18",
-  "fetchedAt": "2026-12-18T00:34:16.712Z",
+  "date": "2026-12-19",
+  "fetchedAt": "2026-12-19T05:11:05.215Z",
   "source": "https://github.com/trending?since=daily",
   "repos": [
-    {
-      "name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "starsToday": 1419,
-      "totalStars": 19173,
-      "forks": 3249
-    },
     {
       "name": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "starsToday": 1347,
-      "totalStars": 350841,
-      "forks": 29744
+      "starsToday": 1243,
+      "totalStars": 352217,
+      "forks": 29861
     },
     {
       "name": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "starsToday": 1265,
-      "totalStars": 72499,
-      "forks": 7099
+      "starsToday": 1184,
+      "totalStars": 73714,
+      "forks": 7153
     },
     {
       "name": "openai/plugins",
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "starsToday": 1248,
-      "totalStars": 11228,
-      "forks": 1338
-    },
-    {
-      "name": "danieldaeschle/rusty-teams",
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "language": "Rust",
-      "starsToday": 670,
-      "totalStars": 3058,
-      "forks": 325
-    },
-    {
-      "name": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "starsToday": 571,
-      "totalStars": 339781,
-      "forks": 30256
-    },
-    {
-      "name": "Zaneris/passenger",
-      "url": "https://github.com/Zaneris/passenger",
-      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
-      "language": "C#",
-      "starsToday": 386,
-      "totalStars": 2152,
-      "forks": 150
-    },
-    {
-      "name": "gofiber/fiber",
-      "url": "https://github.com/gofiber/fiber",
-      "description": "⚡️ Express inspired web framework written in Go",
-      "language": "Go",
-      "starsToday": 385,
-      "totalStars": 40969,
-      "forks": 2250
-    },
-    {
-      "name": "aquasecurity/trivy",
-      "url": "https://github.com/aquasecurity/trivy",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "language": "Go",
-      "starsToday": 369,
-      "totalStars": 40806,
-      "forks": 1081
-    },
-    {
-      "name": "google-gemini/gemini-skills",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "language": "Python",
-      "starsToday": 265,
-      "totalStars": 5945,
-      "forks": 641
+      "starsToday": 1136,
+      "totalStars": 12076,
+      "forks": 1413
     },
     {
       "name": "commaai/openpilot",
       "url": "https://github.com/commaai/openpilot",
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
-      "starsToday": 218,
-      "totalStars": 65321,
-      "forks": 11575
+      "starsToday": 719,
+      "totalStars": 65891,
+      "forks": 11623
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "starsToday": 718,
+      "totalStars": 6649,
+      "forks": 682
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "starsToday": 712,
+      "totalStars": 340522,
+      "forks": 30308
+    },
+    {
+      "name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "starsToday": 677,
+      "totalStars": 4224,
+      "forks": 286
+    },
+    {
+      "name": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "starsToday": 323,
+      "totalStars": 41143,
+      "forks": 1092
+    },
+    {
+      "name": "unitycatalog/unitycatalog",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "description": "Open, Multi-modal Catalog for Data & AI",
+      "language": "Java",
+      "starsToday": 68,
+      "totalStars": 4086,
+      "forks": 761
+    },
+    {
+      "name": "NVIDIA/physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "language": "Python",
+      "starsToday": 38,
+      "totalStars": 3868,
+      "forks": 894
+    },
+    {
+      "name": "php/php-src",
+      "url": "https://github.com/php/php-src",
+      "description": "The PHP Interpreter",
+      "language": "C",
+      "starsToday": 24,
+      "totalStars": 42003,
+      "forks": 8566
+    },
+    {
+      "name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "starsToday": 24,
+      "totalStars": 10656,
+      "forks": 888
+    },
+    {
+      "name": "vllm-project/vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "language": "Python",
+      "starsToday": 22,
+      "totalStars": 3527,
+      "forks": 3081
     }
   ]
 }
