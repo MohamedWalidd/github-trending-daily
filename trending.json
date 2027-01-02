@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "fetchedAt": "2027-01-01T06:53:17.058Z",
+  "date": "2027-01-02",
+  "fetchedAt": "2027-01-02T06:12:25.767Z",
   "source": "https://github.com/trending?since=daily",
   "repos": [
     {
@@ -8,99 +8,135 @@
       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
-      "starsToday": 1774,
-      "totalStars": 8088,
-      "forks": 567
+      "starsToday": 1564,
+      "totalStars": 9970,
+      "forks": 661
     },
     {
       "name": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "starsToday": 1489,
-      "totalStars": 363834,
-      "forks": 30764
-    },
-    {
-      "name": "0x0funky/agent-sprite-forge",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "language": "Python",
-      "starsToday": 1260,
-      "totalStars": 16175,
-      "forks": 1311
+      "starsToday": 1051,
+      "totalStars": 365156,
+      "forks": 30865
     },
     {
       "name": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "starsToday": 1189,
-      "totalStars": 227584,
-      "forks": 11871
-    },
-    {
-      "name": "opendatalab/MinerU",
-      "url": "https://github.com/opendatalab/MinerU",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "language": "Python",
-      "starsToday": 968,
-      "totalStars": 90756,
-      "forks": 7284
-    },
-    {
-      "name": "bytedance/deer-flow",
-      "url": "https://github.com/bytedance/deer-flow",
-      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-      "language": "Python",
-      "starsToday": 376,
-      "totalStars": 88412,
-      "forks": 12666
-    },
-    {
-      "name": "shinyobjectz/raea",
-      "url": "https://github.com/shinyobjectz/raea",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "language": "TypeScript",
-      "starsToday": 318,
-      "totalStars": 9835,
-      "forks": 702
-    },
-    {
-      "name": "OpenBMB/MiniCPM-o",
-      "url": "https://github.com/OpenBMB/MiniCPM-o",
-      "description": "See, listen, and speak while thinking and acting.",
-      "language": "Python",
-      "starsToday": 213,
-      "totalStars": 28135,
-      "forks": 2214
-    },
-    {
-      "name": "KeygraphHQ/shannon",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "language": "TypeScript",
-      "starsToday": 207,
-      "totalStars": 56103,
-      "forks": 6623
+      "starsToday": 909,
+      "totalStars": 228588,
+      "forks": 11931
     },
     {
       "name": "soxoj/maigret",
       "url": "https://github.com/soxoj/maigret",
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "language": "Python",
-      "starsToday": 152,
-      "totalStars": 43123,
-      "forks": 3586
+      "starsToday": 684,
+      "totalStars": 43933,
+      "forks": 3639
+    },
+    {
+      "name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "starsToday": 444,
+      "totalStars": 56557,
+      "forks": 6660
+    },
+    {
+      "name": "DavidHDev/react-bits",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "language": "JavaScript",
+      "starsToday": 397,
+      "totalStars": 56904,
+      "forks": 2968
+    },
+    {
+      "name": "OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "description": "See, listen, and speak while thinking and acting.",
+      "language": "Python",
+      "starsToday": 362,
+      "totalStars": 28438,
+      "forks": 2235
     },
     {
       "name": "hatchet-dev/hatchet",
       "url": "https://github.com/hatchet-dev/hatchet",
       "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
       "language": "Go",
-      "starsToday": 35,
-      "totalStars": 8843,
-      "forks": 603
+      "starsToday": 309,
+      "totalStars": 9215,
+      "forks": 626
+    },
+    {
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "starsToday": 200,
+      "totalStars": 86682,
+      "forks": 8138
+    },
+    {
+      "name": "huggingface/speech-to-speech",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "description": "Build voice agents with open-source models",
+      "language": "Python",
+      "starsToday": 195,
+      "totalStars": 14871,
+      "forks": 1820
+    },
+    {
+      "name": "NVIDIA/SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "language": "Python",
+      "starsToday": 177,
+      "totalStars": 6030,
+      "forks": 528
+    },
+    {
+      "name": "LadybirdBrowser/ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "description": "Truly independent web browser",
+      "language": "Rust",
+      "starsToday": 161,
+      "totalStars": 73699,
+      "forks": 3566
+    },
+    {
+      "name": "google/osv-scanner",
+      "url": "https://github.com/google/osv-scanner",
+      "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "language": "Go",
+      "starsToday": 144,
+      "totalStars": 12726,
+      "forks": 983
+    },
+    {
+      "name": "t8y2/motty",
+      "url": "https://github.com/t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "language": "Go",
+      "starsToday": 124,
+      "totalStars": 7068,
+      "forks": 640
+    },
+    {
+      "name": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "starsToday": 45,
+      "totalStars": 42562,
+      "forks": 2816
     }
   ]
 }
